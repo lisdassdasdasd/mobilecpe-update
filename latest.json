@@ -1,9 +1,9 @@
 {
-  "versionCode": 10534,
-  "versionName": "1.5.34",
+  "versionCode": 10547,
+  "versionName": "1.5.47",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/U5sHqOk2vT",
-  "notes": "修复热点频段/信道切换不落地：改用系统原生 force-softap-band/channel 预置强制频段信道后重启热点落地；修复系统真实频段/信道回读（取当前生效配置）；频段/信道选择在重开热点与开机后自动保留。2.4G 信道6 / 5G 信道36 双向验证通过。",
-  "publishTime": "2026-12-16",
+  "apkUrl": "https://aka.doubaocdn.com/s/GZKDNdMHEv",
+  "notes": "新增短信/来电转发：支持 Bark、企业微信、钉钉、飞书、Telegram、Server酱、PushPlus、自定义 Webhook 八通道；来电响铃即时推送、未接兜底，root 直读信箱与通话记录绕过系统拦截。修复国内站点误走代理导致打不开的 DNS 分流问题；频段/信道按当前手机支持动态检测并可锁定；数据伪装（归属地+IP 锚点）。加强后台长驻：前台服务常驻唤醒锁、加入电池优化白名单、放开后台运行限制；首启集中申请短信/通话/电话/通知/定位权限。",
+  "publishTime": "2026-12-17",
   "channel": "ai"
 }
