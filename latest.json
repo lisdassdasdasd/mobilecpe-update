@@ -1,9 +1,9 @@
 {
-  "versionCode": 10531,
-  "versionName": "1.5.31",
+  "versionCode": 10534,
+  "versionName": "1.5.34",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/8645t6X6Mk",
-  "notes": "外网提速：拦截 QUIC(UDP 443) 强制回退 TCP/HTTP2，TUN 改用 mixed 栈、MTU 调至 1400，内核进程提优先级，改善 YouTube 播放与网页打开速度；三内核（sing-box / mihomo / xray）同步生效。",
+  "apkUrl": "https://aka.doubaocdn.com/s/U5sHqOk2vT",
+  "notes": "修复热点频段/信道切换不落地：改用系统原生 force-softap-band/channel 预置强制频段信道后重启热点落地；修复系统真实频段/信道回读（取当前生效配置）；频段/信道选择在重开热点与开机后自动保留。2.4G 信道6 / 5G 信道36 双向验证通过。",
   "publishTime": "2026-12-16",
   "channel": "ai"
 }
