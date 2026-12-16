@@ -1,9 +1,9 @@
 {
-  "versionCode": 10528,
-  "versionName": "1.5.28",
+  "versionCode": 10530,
+  "versionName": "1.5.30",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/dVU4CLwiW4",
-  "notes": "版本号递进发版，用于验证 App 内版本更新检查与下载流程。",
+  "apkUrl": "https://aka.doubaocdn.com/s/16zYbeJREC",
+  "notes": "更新检查改用固定公开清单仓库；手动检查：有新版本弹新旧版本对比与更新按钮，已是最新提示「已是最新版本」；每日自动检测。",
   "publishTime": "2026-12-16",
   "channel": "ai"
 }
