@@ -1,9 +1,9 @@
 {
-  "versionCode": 10531,
-  "versionName": "1.5.31",
+  "versionCode": 10532,
+  "versionName": "1.5.32",
   "minVersionCode": 10500,
-  "apkUrl": "",
-  "notes": "测试通道已初始化，测试 APK 下载地址待发布。",
+  "apkUrl": "https://aka.doubaocdn.com/s/pjqz3fTkvt",
+  "notes": "【测试版】修复频段/信道切换：以前点了会提示已切换但实际没变，现在切换后按系统真实配置校验，没成功就明确报错；framework 助手没权限时改用系统命令带频段+频点重启热点，2.4G→信道6、5G→信道36；首页频段/信道改为读系统真实值，图标会跟着变。",
   "publishTime": "2026-12-16",
   "channel": "test"
 }
