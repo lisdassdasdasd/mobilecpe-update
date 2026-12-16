@@ -1,9 +1,9 @@
 {
-  "versionCode": 10530,
-  "versionName": "1.5.30",
+  "versionCode": 10531,
+  "versionName": "1.5.31",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/16zYbeJREC",
-  "notes": "更新检查改用固定公开清单仓库；手动检查：有新版本弹新旧版本对比与更新按钮，已是最新提示「已是最新版本」；每日自动检测。",
+  "apkUrl": "https://aka.doubaocdn.com/s/8645t6X6Mk",
+  "notes": "外网提速：拦截 QUIC(UDP 443) 强制回退 TCP/HTTP2，TUN 改用 mixed 栈、MTU 调至 1400，内核进程提优先级，改善 YouTube 播放与网页打开速度；三内核（sing-box / mihomo / xray）同步生效。",
   "publishTime": "2026-12-16",
   "channel": "ai"
 }
