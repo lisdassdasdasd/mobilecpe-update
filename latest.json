@@ -1,9 +1,9 @@
 {
-  "versionCode": 10547,
-  "versionName": "1.5.47",
+  "versionCode": 10550,
+  "versionName": "1.5.50",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/GZKDNdMHEv",
-  "notes": "新增短信/来电转发：支持 Bark、企业微信、钉钉、飞书、Telegram、Server酱、PushPlus、自定义 Webhook 八通道；来电响铃即时推送、未接兜底，root 直读信箱与通话记录绕过系统拦截。修复国内站点误走代理导致打不开的 DNS 分流问题；频段/信道按当前手机支持动态检测并可锁定；数据伪装（归属地+IP 锚点）。加强后台长驻：前台服务常驻唤醒锁、加入电池优化白名单、放开后台运行限制；首启集中申请短信/通话/电话/通知/定位权限。",
-  "publishTime": "2026-12-17",
+  "apkUrl": "https://aka.doubaocdn.com/s/0IHC7YaT7W",
+  "notes": "远程授权修复：试用到期/远程封禁进入锁屏激活界面，锁屏页轮询远程放行自动解锁，补拉间隔 10 秒；远程激活支持限时天数与永久授权。运行/崩溃/转发日记中文化，开机即上报、操作逐项留痕，附带品牌机型信息；补齐短信/来电转发诊断与后台长驻唤醒锁。",
+  "publishTime": "2026-12-18",
   "channel": "ai"
 }
