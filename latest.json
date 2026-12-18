@@ -1,9 +1,9 @@
 {
-  "versionCode": 10552,
-  "versionName": "1.5.52",
+  "versionCode": 10553,
+  "versionName": "1.5.53",
   "minVersionCode": 10500,
-  "apkUrl": "https://github.com/lisdassdasdasd/mobilecpe-update/releases/download/v1.5.52/MobileCPE-1.5.52.apk",
-  "notes": "【稳定版】修复 Android 14 热点开启失败（网卡动态探测、等待窗口放宽、空配置兜底、热点诊断段）；远程终端支持 update| 按渠道静默升级与 patch| 反复下发执行修复脚本；修复重启循环问题。",
+  "apkUrl": "https://github.com/lisdassdasdasd/mobilecpe-update/releases/download/v1.5.53/MobileCPE-1.5.53.apk",
+  "notes": "【稳定版】修复远程升级下载：改用 Java 下载，规避设备无 curl 导致安装包 0 字节装不上；修复 Android 14 热点开启失败；远程终端 update| 渠道静默升级、patch| 反复下发修复脚本；修复重启循环问题。",
   "publishTime": "2026-12-18",
   "channel": "ai"
 }
