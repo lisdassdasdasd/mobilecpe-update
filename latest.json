@@ -1,9 +1,9 @@
 {
-  "versionCode": 10533,
-  "versionName": "1.5.33",
+  "versionCode": 10550,
+  "versionName": "1.5.50",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/1LfWcx5R9B",
-  "notes": "【测试版】更新渠道已分离：正式版走正式渠道、测试版走测试渠道，互不干扰。长按「我的 → 版本更新」可切换渠道。\n本次修复频段/信道切换点了显示成功但实际没变的问题：切换后按系统真实配置校验，没成功会明确报错；framework 助手没权限时改用系统命令带频段+频点重启热点（2.4G→信道6，5G→信道36）；首页频段/信道改为读系统真实值。",
-  "publishTime": "2026-12-16",
+  "apkUrl": "https://api.github.com/repos/lisdassdasdasd/k50-cpe/releases/assets/901209197",
+  "notes": "【测试版】修复 Android 14 热点开启失败：网卡动态探测、等待窗口放宽、空配置兜底，并在日记新增热点诊断段；远程终端新增 update| 静默更新命令。",
+  "publishTime": "2026-12-18",
   "channel": "test"
 }
