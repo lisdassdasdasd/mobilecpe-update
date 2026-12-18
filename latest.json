@@ -1,9 +1,9 @@
 {
-  "versionCode": 10550,
-  "versionName": "1.5.50",
+  "versionCode": 10551,
+  "versionName": "1.5.51",
   "minVersionCode": 10500,
-  "apkUrl": "https://aka.doubaocdn.com/s/0IHC7YaT7W",
-  "notes": "远程授权修复：试用到期/远程封禁进入锁屏激活界面，锁屏页轮询远程放行自动解锁，补拉间隔 10 秒；远程激活支持限时天数与永久授权。运行/崩溃/转发日记中文化，开机即上报、操作逐项留痕，附带品牌机型信息；补齐短信/来电转发诊断与后台长驻唤醒锁。",
+  "apkUrl": "https://aka.doubaocdn.com/s/RQUH96xYzJ",
+  "notes": "公告卡片：日记查看器可推送公告，首页顶部展示、可关闭；远程终端按设备单独推送命令，执行结果回写日记；修复一条重启/关机命令被反复执行导致循环重启的问题；日记补充软件运行状态与各功能开关状态。",
   "publishTime": "2026-12-18",
   "channel": "ai"
 }
