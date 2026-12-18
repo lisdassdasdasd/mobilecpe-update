@@ -2,8 +2,8 @@
   "versionCode": 10550,
   "versionName": "1.5.50",
   "minVersionCode": 10500,
-  "apkUrl": "https://api.github.com/repos/lisdassdasdasd/k50-cpe/releases/assets/901279162",
-  "notes": "【测试版】修复 Android 14 热点开启失败（网卡动态探测、等待窗口放宽、空配置兜底、热点诊断段）；修复热点失败提示里 grep 正则不兼容 toybox 的报错；远程终端新增 update| 静默更新命令。",
+  "apkUrl": "https://api.github.com/repos/lisdassdasdasd/k50-cpe/releases/assets/901298743",
+  "notes": "【测试版】修复 Android 14 热点开启失败与 grep 正则兼容报错；远程终端新增 update|test/ai 按渠道静默升级、patch|b64 反复下发执行修复脚本。",
   "publishTime": "2026-12-18",
   "channel": "test"
 }
