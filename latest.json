@@ -3,7 +3,7 @@
   "versionName": "1.5.51",
   "minVersionCode": 10500,
   "apkUrl": "https://aka.doubaocdn.com/s/RQUH96xYzJ",
-  "notes": "公告卡片：日记查看器可推送公告，首页顶部展示、可关闭；修复一条重启/关机命令被反复执行导致循环重启的问题。",
+  "notes": "已修复重启循环问题。",
   "publishTime": "2026-12-18",
   "channel": "ai"
 }
